@@ -16,7 +16,7 @@ using mvn spring-boot:run.
 
 Instructions for booting the rms-gateway-service using Git Bash:
    git clone <this repository>
-   cd rms-config-service
+   cd rms-gateway-service
    To run:
       mvn spring-boot:run
 
