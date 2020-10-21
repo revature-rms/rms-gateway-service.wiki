@@ -25,3 +25,5 @@ Auto-generated documentation detailing endpoints as well as the JSON
 data required to use them is being generated using swagger.
 Currently, development is in progress to access these docs through
 the gateway. Booting instructions for swagger are available on rms-documentation-service.
+
+# [Next Steps](Next Steps)
