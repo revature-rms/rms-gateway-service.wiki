@@ -26,4 +26,4 @@ data required to use them is being generated using swagger.
 Currently, development is in progress to access these docs through
 the gateway. Booting instructions for swagger are available on rms-documentation-service.
 
-# [Next Steps](Next Steps)
+[Next Steps](https://github.com/revature-rms/rms-gateway-service/wiki/Next-Steps)
